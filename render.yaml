@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: phishguard
+    env: python
+    plan: free
+    region: oregon
+    pythonVersion: "3.12"
+    buildCommand: >
+      apt-get install -y tesseract-ocr &&
+      pip install -r phishguard/backend/requirements.txt
+    startCommand: cd phishguard/backend && uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
