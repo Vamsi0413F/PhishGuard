@@ -14,4 +14,5 @@ numpy>=1.26
 joblib>=1.3
 ucimlrepo>=0.0.7
 pillow>=10.0
-pytesseract>=0.3.10
+# pytesseract is optional — requires the tesseract system binary.
+# Install it manually if you need OCR on screenshots.
