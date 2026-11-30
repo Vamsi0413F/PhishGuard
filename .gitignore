@@ -1,0 +1,50 @@
+# Python virtual environments
+venv/
+venv312/
+.venv/
+phishguard/backend/.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Environment variables / secrets
+.env
+*.env
+.env.*
+
+# Editor dirs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# ML model artifacts (can be large — regenerate via train scripts)
+phishguard/backend/ml/models/*.pkl
+phishguard/backend/ml/models/*.joblib
+phishguard/backend/ml/models/*.bin
+
+# Large data files
+phishguard/backend/data/phishing_feed.db
+phishguard/backend/data/phishing-links-ACTIVE.txt

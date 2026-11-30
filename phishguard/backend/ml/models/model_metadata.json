@@ -1,0 +1,56 @@
+{
+  "model_name": "lightgbm",
+  "features": [
+    "URLLength",
+    "DomainLength",
+    "IsDomainIP",
+    "TLD",
+    "TLDLength",
+    "NoOfSubDomain",
+    "HasObfuscation",
+    "NoOfObfuscatedChar",
+    "ObfuscationRatio",
+    "NoOfLettersInURL",
+    "LetterRatioInURL",
+    "NoOfDegitsInURL",
+    "DegitRatioInURL",
+    "NoOfEqualsInURL",
+    "NoOfQMarkInURL",
+    "NoOfAmpersandInURL",
+    "NoOfOtherSpecialCharsInURL",
+    "SpacialCharRatioInURL",
+    "IsHTTPS"
+  ],
+  "numeric_features": [
+    "URLLength",
+    "DomainLength",
+    "IsDomainIP",
+    "TLDLength",
+    "NoOfSubDomain",
+    "HasObfuscation",
+    "NoOfObfuscatedChar",
+    "ObfuscationRatio",
+    "NoOfLettersInURL",
+    "LetterRatioInURL",
+    "NoOfDegitsInURL",
+    "DegitRatioInURL",
+    "NoOfEqualsInURL",
+    "NoOfQMarkInURL",
+    "NoOfAmpersandInURL",
+    "NoOfOtherSpecialCharsInURL",
+    "SpacialCharRatioInURL",
+    "IsHTTPS"
+  ],
+  "categorical_features": [
+    "TLD"
+  ],
+  "label_mapping": {
+    "0": "phishing",
+    "1": "legitimate"
+  },
+  "training_date": "2026-11-29T19:39:58.734863+00:00",
+  "split_method": "domain_grouped",
+  "random_seed": 42,
+  "best_f1": 0.9976257604985903,
+  "best_roc_auc": 0.9991798896372585
+}

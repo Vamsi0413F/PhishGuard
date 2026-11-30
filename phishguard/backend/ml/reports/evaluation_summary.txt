@@ -1,0 +1,60 @@
+PhishGuard URL ML Model — Evaluation Summary
+==================================================
+Date: 2026-11-29T19:39:58.740713+00:00
+Dataset: PhiUSIIL (UCI id=967), DOI:10.1016/j.cose.2023.103545
+Label mapping: 0=phishing, 1=legitimate
+Selected features: 19 URL-string-only features
+Split method: domain_grouped
+Random seed: 42
+
+--- xgboost ---
+  Accuracy:   0.9971
+  Precision:  0.9964
+  Recall:     0.9986
+  F1 Score:   0.9975
+  ROC-AUC:    0.9991
+  FPR:        0.0049
+  FNR:        0.0014
+  Confusion:  TN=19701  FP=97
+              FN=38  TP=26885
+
+--- lightgbm ---
+  Accuracy:   0.9973
+  Precision:  0.9964
+  Recall:     0.9988
+  F1 Score:   0.9976
+  ROC-AUC:    0.9992
+  FPR:        0.0049
+  FNR:        0.0012
+  Confusion:  TN=19701  FP=97
+              FN=31  TP=26892
+
+Best model: lightgbm (selected by F1 score)
+
+Feature importance (permutation, F1 scoring):
+  URLLength                       mean=0.3291  std=0.0017
+  TLD                             mean=0.2117  std=0.0008
+  DomainLength                    mean=0.1505  std=0.0012
+  HasObfuscation                  mean=0.0357  std=0.0003
+  SpacialCharRatioInURL           mean=0.0271  std=0.0007
+  TLDLength                       mean=0.0142  std=0.0004
+  DegitRatioInURL                 mean=0.0093  std=0.0003
+  NoOfSubDomain                   mean=0.0013  std=0.0001
+  LetterRatioInURL                mean=0.0004  std=0.0001
+  NoOfEqualsInURL                 mean=0.0002  std=0.0000
+  IsHTTPS                         mean=0.0001  std=0.0001
+  NoOfDegitsInURL                 mean=0.0001  std=0.0001
+  IsDomainIP                      mean=0.0000  std=0.0000
+  NoOfObfuscatedChar              mean=0.0000  std=0.0000
+  ObfuscationRatio                mean=0.0000  std=0.0000
+  NoOfLettersInURL                mean=0.0000  std=0.0000
+  NoOfQMarkInURL                  mean=0.0000  std=0.0000
+  NoOfAmpersandInURL              mean=0.0000  std=0.0000
+  NoOfOtherSpecialCharsInURL      mean=0.0000  std=0.0000
+
+How to use feature importance for user explanations:
+  When PhishGuard flags a URL, the top features from this list
+  indicate *which URL characteristics* contributed most to the
+  classification. For example, if URLLength and IsDomainIP rank
+  highly, the system can tell the user: 'This URL is unusually
+  long and uses a raw IP address instead of a domain name.'

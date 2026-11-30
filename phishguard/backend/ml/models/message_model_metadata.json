@@ -1,0 +1,28 @@
+{
+  "model_name": "calibrated_linear_svc",
+  "datasets": [
+    {
+      "name": "UCI SMS Spam Collection",
+      "url": "https://archive.ics.uci.edu/static/public/228/sms+spam+collection.zip",
+      "label_mapping": {
+        "ham": 0,
+        "spam": 1
+      }
+    },
+    {
+      "name": "Phishing Email Dataset (zefang-liu/phishing-email-dataset)",
+      "url": "https://huggingface.co/datasets/zefang-liu/phishing-email-dataset",
+      "label_mapping": {
+        "Safe Email": 0,
+        "Phishing Email": 1
+      }
+    }
+  ],
+  "total_deduplicated_records": 22680,
+  "train_records": 18144,
+  "test_records": 4536,
+  "random_seed": 42,
+  "training_date": "2026-11-29T19:48:05.022451+00:00",
+  "best_f1": 0.9648876404494382,
+  "best_roc_auc": 0.9960067483101717
+}

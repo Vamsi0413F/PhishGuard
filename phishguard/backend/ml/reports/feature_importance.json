@@ -1,0 +1,204 @@
+{
+  "xgboost": {
+    "permutation_importance": {
+      "URLLength": {
+        "mean": 0.3128362161323702,
+        "std": 0.0018158917721264615
+      },
+      "DomainLength": {
+        "mean": 0.1586821363006509,
+        "std": 0.0008327514927709309
+      },
+      "IsDomainIP": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "TLDLength": {
+        "mean": 0.011655499553562588,
+        "std": 0.00046230565412631565
+      },
+      "NoOfSubDomain": {
+        "mean": 0.0010528621699989916,
+        "std": 8.281274209147144e-05
+      },
+      "HasObfuscation": {
+        "mean": 0.03561379982679963,
+        "std": 0.0003106875000699208
+      },
+      "NoOfObfuscatedChar": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "ObfuscationRatio": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "NoOfLettersInURL": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "LetterRatioInURL": {
+        "mean": 0.0001957200553495353,
+        "std": 7.831072457510727e-05
+      },
+      "NoOfDegitsInURL": {
+        "mean": 0.00013555662677673387,
+        "std": 5.815037967858412e-05
+      },
+      "DegitRatioInURL": {
+        "mean": 0.004787145661107606,
+        "std": 0.0002548157677743204
+      },
+      "NoOfEqualsInURL": {
+        "mean": 9.992614010603251e-05,
+        "std": 5.065348883769851e-05
+      },
+      "NoOfQMarkInURL": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "NoOfAmpersandInURL": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "NoOfOtherSpecialCharsInURL": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "SpacialCharRatioInURL": {
+        "mean": 0.022993998703765738,
+        "std": 0.00037991923829836237
+      },
+      "IsHTTPS": {
+        "mean": 9.619725962120018e-05,
+        "std": 4.222402077722394e-05
+      },
+      "TLD": {
+        "mean": 0.21287361519101208,
+        "std": 0.0009137186781309124
+      }
+    },
+    "native_feature_importance": {
+      "URLLength": 0.005051801446825266,
+      "DomainLength": 0.002611262258142233,
+      "IsDomainIP": 0.0,
+      "TLDLength": 0.0015785524155944586,
+      "NoOfSubDomain": 0.027257045730948448,
+      "HasObfuscation": 0.0,
+      "NoOfObfuscatedChar": 0.0,
+      "ObfuscationRatio": 0.0,
+      "NoOfLettersInURL": 0.0005059343529865146,
+      "LetterRatioInURL": 0.00024740336812101305,
+      "NoOfDegitsInURL": 0.09960175305604935,
+      "DegitRatioInURL": 0.0005802495870739222,
+      "NoOfEqualsInURL": 0.0,
+      "NoOfQMarkInURL": 0.0,
+      "NoOfAmpersandInURL": 0.0,
+      "NoOfOtherSpecialCharsInURL": 0.14310158789157867,
+      "SpacialCharRatioInURL": 0.00029995068325661123,
+      "IsHTTPS": 0.7173144817352295,
+      "TLD": 0.001849944470450282
+    }
+  },
+  "lightgbm": {
+    "permutation_importance": {
+      "URLLength": {
+        "mean": 0.3290564594590251,
+        "std": 0.0016895313504037403
+      },
+      "DomainLength": {
+        "mean": 0.15051893775984654,
+        "std": 0.0011596699532198777
+      },
+      "IsDomainIP": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "TLDLength": {
+        "mean": 0.014238692055227764,
+        "std": 0.0003503366228693668
+      },
+      "NoOfSubDomain": {
+        "mean": 0.0013061020435137238,
+        "std": 9.378837660412964e-05
+      },
+      "HasObfuscation": {
+        "mean": 0.03565423453183103,
+        "std": 0.0003104514409585792
+      },
+      "NoOfObfuscatedChar": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "ObfuscationRatio": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "NoOfLettersInURL": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "LetterRatioInURL": {
+        "mean": 0.00037754618906643556,
+        "std": 7.650986961236092e-05
+      },
+      "NoOfDegitsInURL": {
+        "mean": 9.062723634739589e-05,
+        "std": 6.172305687432726e-05
+      },
+      "DegitRatioInURL": {
+        "mean": 0.009285774184844131,
+        "std": 0.00032053027086651885
+      },
+      "NoOfEqualsInURL": {
+        "mean": 0.00018752907403390973,
+        "std": 4.660221577897621e-05
+      },
+      "NoOfQMarkInURL": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "NoOfAmpersandInURL": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "NoOfOtherSpecialCharsInURL": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "SpacialCharRatioInURL": {
+        "mean": 0.027062119119823657,
+        "std": 0.0006763171292344134
+      },
+      "IsHTTPS": {
+        "mean": 0.0001370657391835728,
+        "std": 5.937827091755271e-05
+      },
+      "TLD": {
+        "mean": 0.21166946602153702,
+        "std": 0.000835548809836185
+      }
+    },
+    "native_feature_importance": {
+      "URLLength": 1479.0,
+      "DomainLength": 1304.0,
+      "IsDomainIP": 0.0,
+      "TLDLength": 475.0,
+      "NoOfSubDomain": 681.0,
+      "HasObfuscation": 0.0,
+      "NoOfObfuscatedChar": 0.0,
+      "ObfuscationRatio": 0.0,
+      "NoOfLettersInURL": 453.0,
+      "LetterRatioInURL": 536.0,
+      "NoOfDegitsInURL": 248.0,
+      "DegitRatioInURL": 221.0,
+      "NoOfEqualsInURL": 0.0,
+      "NoOfQMarkInURL": 0.0,
+      "NoOfAmpersandInURL": 0.0,
+      "NoOfOtherSpecialCharsInURL": 489.0,
+      "SpacialCharRatioInURL": 479.0,
+      "IsHTTPS": 130.0,
+      "TLD": 2505.0
+    }
+  }
+}

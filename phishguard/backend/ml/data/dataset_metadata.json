@@ -1,0 +1,38 @@
+{
+  "dataset_name": "PhiUSIIL Phishing URL (Website)",
+  "uci_id": 967,
+  "source_paper": "Prasad & Chandra, Computers & Security, 2023, DOI:10.1016/j.cose.2023.103545",
+  "retrieval_date": "2026-11-29T19:25:39.614384+00:00",
+  "total_records": 235795,
+  "label_mapping": {
+    "0": "phishing",
+    "1": "legitimate"
+  },
+  "feature_count": 54,
+  "selected_features": [
+    "URLLength",
+    "DomainLength",
+    "IsDomainIP",
+    "TLD",
+    "TLDLength",
+    "NoOfSubDomain",
+    "HasObfuscation",
+    "NoOfObfuscatedChar",
+    "ObfuscationRatio",
+    "NoOfLettersInURL",
+    "LetterRatioInURL",
+    "NoOfDegitsInURL",
+    "DegitRatioInURL",
+    "NoOfEqualsInURL",
+    "NoOfQMarkInURL",
+    "NoOfAmpersandInURL",
+    "NoOfOtherSpecialCharsInURL",
+    "SpacialCharRatioInURL",
+    "IsHTTPS"
+  ],
+  "feature_justification": "All 19 features are extractable from the URL string alone without visiting the website.",
+  "class_distribution": {
+    "1": 134850,
+    "0": 100945
+  }
+}

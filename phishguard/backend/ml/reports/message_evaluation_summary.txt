@@ -1,0 +1,37 @@
+PhishGuard Message/Email ML Model — Evaluation Summary
+=======================================================
+Date: 2026-11-29T19:48:05.022451+00:00
+Total deduplicated records: 22680 (Train: 18144, Test: 4536)
+Label mapping: 0=legitimate/ham, 1=phishing/spam
+
+--- logistic_regression ---
+  Accuracy:   0.9751
+  Precision:  0.9623
+  Recall:     0.9589
+  F1 Score:   0.9606
+  ROC-AUC:    0.9953
+  FPR:        0.0174
+  FNR:        0.0411
+  Confusion:  TN=3045 FP=54 FN=59 TP=1378
+
+--- calibrated_linear_svc ---
+  Accuracy:   0.9780
+  Precision:  0.9738
+  Recall:     0.9562
+  F1 Score:   0.9649
+  ROC-AUC:    0.9960
+  FPR:        0.0119
+  FNR:        0.0438
+  Confusion:  TN=3062 FP=37 FN=63 TP=1374
+
+--- complement_nb ---
+  Accuracy:   0.9583
+  Precision:  0.9122
+  Recall:     0.9610
+  F1 Score:   0.9360
+  ROC-AUC:    0.9921
+  FPR:        0.0429
+  FNR:        0.0390
+  Confusion:  TN=2966 FP=133 FN=56 TP=1381
+
+Best model: calibrated_linear_svc (F1=0.9649)
